@@ -106,3 +106,6 @@ if __name__ == "__main__":
 #just trying to do update it from local to github if you see this in github then i did it properly
 #and also ignore above note it is of no use in code
 
+Print("thanks for using")
+
+
