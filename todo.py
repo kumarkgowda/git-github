@@ -81,9 +81,12 @@ def main() -> None:
         print("4. Delete task")
         print("5. Exit")
 
-        choice = input("Choose an option (1-5): ").strip()
+        choice = input("Choose an option (1-6): ").strip()
         if choice == "1":
             show_tasks(tasks)
+        elif choice == "eshh":
+            print("hogee somberiii")
+
         elif choice == "2":
             add_task(tasks)
         elif choice == "3":
@@ -98,4 +101,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main() 
+
+#just trying to do update it from local to github if you see this in github then i did it properly
+#and also ignore above note it is of no use in code
+
